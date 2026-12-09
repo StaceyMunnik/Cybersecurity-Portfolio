@@ -1,4 +1,4 @@
-# Home Lab portfolio Projects
+# Portfolio Projects
 
  This repository wil demenstrate my Cybersecurity Home Lab Projects, the setting up of cybersecurity homelab allows me to practice and improve my skills in a safe environment. This portfolio comprises of the following 7 projects:
  
