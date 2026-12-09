@@ -2,8 +2,8 @@
 Welcome to my Cybersecurity Portfolio
 This repository showcases a collection of hands-on projects and labs completed as part of my professional development and collection of cybersecurity certifications. It demonstrates the practical, technical skills acquired on my jounrney to becoming a cybersecurity professional. Accumalating certifications upon successful completion and gaining valuable experience trough home labs — reflecting both on my foundational knowledge and applied technical expertise in the field.
 
-### About This Portfolio
-This portfolio comprises of projects undertaken across multiple certification programs and self-directed study, including technical notes, lab walkthroughs, reflective analyses, and hands-on project outputs — utilizing tools such as Splunk SPL, Chronicle, Wireshark, tcpdump, Suricata, Wazuh, and Security Onion.
+### Professional Development Jounrey
+This portfolio comprises of my personal journey taken to become a cybersecurity professional after I made an intentional decision to pivot in Tech after a 10+ years in finance. The projects undertaken across multiple certification programs, supportive cyber communities and self-directed study, includes technical notes, lab walkthroughs, reflective analyses, and hands-on project thats outputs my experience.
 
 ### The Google Cybersecurity Certificate consists of 9 courses:
 1.Foundations of Cybersecurity
@@ -44,25 +44,16 @@ Incident Response: Splunk, Python
 Identity & Access Management: AWS
 Database Security: SQL, MySQL
 
-### Learning, Certifications & Bandges
-Netcamps Group Cybersecurity Workshop
-(Coursera) Google Cybersecurity Professional Certificate 
+### Future Projects
+This portfolio is continually evolving. New projects will be added timely, as I continue to learn and grow in the cybersecurity field.
 
-<img width="348" height="332" alt="Bandge" src="https://github.com/user-attachments/assets/568010d1-3f90-4d77-9f76-74fa9bb82364" />
+### About Me
+Entry-level security operations professional transitioning into cybersecurity, bringing 10+ years of experience across credit risk, compliance, investigations and evidence-based decision-making. Continuously developing hands-on capabilities in security monitoring, alert triage, log analysis, phishing investigation, incident response and AWS cloud security through practical labs and projects. I hold the Google Cybersecurity Professional Certificate and AWS Certified Cloud Practitioner certification.  This portfolio offers a strong foundation in identifying anomalies, documenting findings, assessing risk and communicating discrepancies clearly to technical and non-technical stakeholders and strengthening enterprise security posture. With a solid foundation in both theoretical and practical cybersecurity skills, I am focused on helping organizations mitigate risk and defend against evolving cyber threats. I am eager to apply this knowledge to real-world security challenges and contribute to building resilient, secure environments.
 
 ### Contact Me
 LinkedIn:www.linkedin.com/in/stacey-m-11a6222a
 Email: stacey.munnik@outlook.com 
 Feel free to contact me should you have any questions or would like to discuss cybersecurity trends, methodologies, or career opportunities.
-
-### Future Projects
-This portfolio is continually evolving. New projects will be added timely, as I continue to learn and grow in the cybersecurity field.
-
-### About Me
-I am passionate about securing systems, automating workflows, and strengthening enterprise security posture. With a solid foundation in both theoretical and practical cybersecurity skills, I am focused on helping organizations mitigate risk and defend against evolving cyber threats. I am eager to apply this knowledge to real-world security challenges and contribute to building resilient, secure environments.
-
-```
-
 
 
 
