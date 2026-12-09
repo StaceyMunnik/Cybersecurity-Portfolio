@@ -1,9 +1,9 @@
 ### Cybersecurity Portfolio
 Welcome to my Cybersecurity Portfolio
-This repository showcases a collection of hands-on projects and labs completed as part of my cybersecurity certifications and professional development. It demonstrates the practical, technical skills acquired across nine completed courses, culminating in certification upon successful completion — reflecting both my foundational knowledge and applied technical expertise in the field.
+This repository showcases a collection of hands-on projects and labs completed as part of my professional development and collection of cybersecurity certifications. It demonstrates the practical, technical skills acquired on my jounrney to becoming a cybersecurity professional. Accumalating certifications upon successful completion and gaining valuable experience trough home labs — reflecting both on my foundational knowledge and applied technical expertise in the field.
 
 ### About This Portfolio
-This portfolio comprises projects undertaken across multiple certification programs and self-directed study, including technical notes, lab walkthroughs, reflective analyses, and hands-on project outputs — utilizing tools such as Splunk SPL, Chronicle, Wireshark, tcpdump, Suricata, Wazuh, and Security Onion.
+This portfolio comprises of projects undertaken across multiple certification programs and self-directed study, including technical notes, lab walkthroughs, reflective analyses, and hands-on project outputs — utilizing tools such as Splunk SPL, Chronicle, Wireshark, tcpdump, Suricata, Wazuh, and Security Onion.
 
 ### The Google Cybersecurity Certificate consists of 9 courses:
 1.Foundations of Cybersecurity
