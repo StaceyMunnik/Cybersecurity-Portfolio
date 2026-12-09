@@ -6,8 +6,8 @@ This repository showcases a collection of hands-on projects and labs completed a
 This portfolio comprises of my personal journey taken to become a cybersecurity professional after I made an intentional decision to pivot in Tech after a 10+ years in finance. The projects undertaken across multiple certification programs, supportive cyber communities and self-directed study, includes technical notes, lab walkthroughs, reflective analyses, and hands-on project thats outputs my experience.
 
 ### Certifications & Preperation
-1. Professor Messer - CompTIA Security+ content for CompTIA Security+
-2. The Google Cybersecurity Certificate
+1.Professor Messer - CompTIA Security+ content for CompTIA Security+
+2.The Google Cybersecurity Certificate
 .Foundations of Cybersecurity
 .Play It Safe: Manage Security Risks
 .Connect and Protect:Networks and Network Security
