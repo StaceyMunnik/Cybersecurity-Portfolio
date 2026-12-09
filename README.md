@@ -5,7 +5,7 @@ This repository showcases a collection of hands-on projects and labs completed a
 ### About This Portfolio
 This portfolio comprises projects undertaken across multiple certification programs and self-directed study, including technical notes, lab walkthroughs, reflective analyses, and hands-on project outputs — utilizing tools such as Splunk SPL, Chronicle, Wireshark, tcpdump, Suricata, Wazuh, and Security Onion.
 
-### Programme Overview: The Google Cybersecurity Certificate consists of 9 courses:
+### The Google Cybersecurity Certificate consists of 9 courses:
 1.Foundations of Cybersecurity
 2.Play It Safe: Manage Security Risks
 3.Connect and Protect:Networks and Network Security
@@ -16,7 +16,7 @@ This portfolio comprises projects undertaken across multiple certification progr
 8.Put It to Work: Prepare for Cybersecurity Jobs
 9.Accelerate Your Job Search with AI
 
-The portfolio also covers practical case studies in Security Operations Centers (SOC), incident handling, vulnerability management, and related domains. Each project includes documentation, screenshots, code samples, and concise reports demonstrating methodology and technical decision-making, inclusive use of the following cybersecurity tools:
+This portfolio also covers practical case studies in Security Operations Centers (SOC), incident handling, vulnerability management, and related domains. Each project includes documentation, screenshots, code samples, and concise reports demonstrating methodology and technical decision-making, inclusive use of the following cybersecurity tools:
 . Wireshark, Nmap : for network security and vulnerability analysis
 . Kali Linux, Metasploit : for penetration testing and ethical hacking
 . Python, Bash : for automation and scripting
