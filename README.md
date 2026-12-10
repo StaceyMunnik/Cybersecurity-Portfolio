@@ -1,22 +1,19 @@
-### My Cybersecurity Portfolio
-Welcome to my Cybersecurity Portfolio
+### Stacey Munnik  / Cybersecurity Portfolio
+
+Entry Level: 
+- Junior SOC Analyst / Tier 1 Security Analyst.
+- IT Security Administrator / IT Security Support.
+- Junior Cybersecurity Analyst / Security Operations.
+  
+### Welcome to my Cybersecurity Portfolio
 This repository showcases a collection of hands-on projects and labs completed as part of my professional development and collection of cybersecurity certifications. It demonstrates the practical, technical skills acquired on my jounrney to becoming a cybersecurity professional. Accumalating certifications upon successful completion and gaining valuable experience trough home labs — reflecting both on my foundational knowledge and applied technical expertise in the field.
 
 ### Professional Development Jounrey
 This portfolio comprises of my personal journey taken to become a cybersecurity professional after I made an intentional decision to pivot in Tech after a 10+ years in finance. The projects undertaken across multiple certification programs, supportive cyber communities and self-directed study, includes technical notes, lab walkthroughs, reflective analyses, and hands-on project thats outputs my experience.
 
 ### Certifications & Preperation
-1.Professor Messer - CompTIA Security+ content for CompTIA Security+
+1.Professor Messer - CompTIA Security+ content for CompTIA Security+ (expected 03/27)
 2.The Google Cybersecurity Certificate
-.Foundations of Cybersecurity
-.Play It Safe: Manage Security Risks
-.Connect and Protect:Networks and Network Security
-.Tools of the Trade: Linux and SQL
-.Assets, Threats, and Vulnerabilities
-.Sound the Alarm: Detection and Response
-.Automate Cybersecurity Tasks with Python
-.Put It to Work: Prepare for Cybersecurity Jobs
-.Accelerate Your Job Search with AI
 
 ### Security Operations Center Junior SOC Analyst | Security Analyst
 This portfolio also showcases the path ways I took to secure a role as a Security Operations Centers (SOC), incident handling, vulnerability management, and related domains through guided platforms Try Hack Me, Blue Team Labs and Immersive Labs. I included SOC projects to demonstrate my compentency  as well as through documentation, screenshots, code samples, and concise reports demonstrating methodology and technical decision-making, inclusive use of the following cybersecurity tools:
