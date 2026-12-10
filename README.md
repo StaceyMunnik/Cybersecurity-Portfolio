@@ -12,8 +12,8 @@ This repository showcases a collection of hands-on projects and labs completed a
 This portfolio comprises of my personal journey taken to become a cybersecurity professional after I made an intentional decision to pivot in Tech after a 10+ years in finance. The projects undertaken across multiple certification programs, supportive cyber communities and self-directed study, includes technical notes, lab walkthroughs, reflective analyses, and hands-on project thats outputs my experience.
 
 ### Certifications & Preperation
-1.Professor Messer - CompTIA Security+ content for CompTIA Security+ (expected 03/27)
-2.The Google Cybersecurity Certificate
+- Professor Messer - CompTIA Security+ content for CompTIA Security+ (expected 03/27)
+- The Google Cybersecurity Certificate
 
 ### Security Operations Center Junior SOC Analyst | Security Analyst
 This portfolio also showcases the path ways I took to secure a role as a Security Operations Centers (SOC), incident handling, vulnerability management, and related domains through guided platforms Try Hack Me, Blue Team Labs and Immersive Labs. I included SOC projects to demonstrate my compentency  as well as through documentation, screenshots, code samples, and concise reports demonstrating methodology and technical decision-making, inclusive use of the following cybersecurity tools:
